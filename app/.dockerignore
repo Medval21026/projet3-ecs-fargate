@@ -1,0 +1,7 @@
+# Fichiers à NE PAS copier dans l'image
+__pycache__/
+*.pyc
+*.pyo
+.git/
+Dockerfile
+.dockerignore

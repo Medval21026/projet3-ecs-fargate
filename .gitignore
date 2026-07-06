@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# CDK
+cdk/.venv/
+cdk.out/
+cdk/cdk.out/
+*.d.ts
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Fichiers de travail
+DEPLOIEMENT.md
+guide-soutenance.html
